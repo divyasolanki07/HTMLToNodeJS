@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+
+     <!-- bootstrap -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+
+     <!-- font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+ 
+     <!-- icons -->
+        <link rel="stylesheet" href="./css/all.min.css"/>
+ 
+     <!-- my css -->
+       <link rel="stylesheet" href="./css/about.css"/>
+       <link rel="stylesheet" href="./css/food.css"/>
+ 
+       <!-- media css -->
+        <link rel="stylesheet" href="./css/media.css">
+</head>
+<body>
+        <!-- offcanvas -->
+        <div class="offcanvas offcanvas-top bg-black" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasTopLabel">
+                    <div class="logo fs-3">
+                        Testy <span class="text-warning">Bites</span>
+                    </div>
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+        <div class="offcanvas-body ">
+            <ul class="m-0">
+                <li class="list-unstyled pt-3">
+                    <a href="./food.ejs" class="text-decoration-none text-white">Home</a>
+                </li>
+                <li class="list-unstyled pt-3">
+                    <a href="./about.ejs" class="text-decoration-none link-warning link-offset-2 active">About</a>
+                </li>
+                <li class="list-unstyled pt-3">
+                    <a href="./menu.ejs" class="text-decoration-none text-white">Menu</a>
+                </li>
+                <li class="list-unstyled pt-3">
+                    <a href="./blog.ejs" class="text-decoration-none text-white">Stories</a>
+                </li>
+                <li class="list-unstyled pt-3">
+                    <a href="./contact.ejs" class="text-decoration-none text-white">Contact</a>
+                </li>
+                <li class="list-unstyled pt-3">
+                    <a href="./booking.ejs"> <button class="btn btn-warning col-12 text-start" type="button">Book A Table</button> </a>
+                </li>
+            </ul>
+        </div>
+        </div>
+        <!-- offcanvas end-->
+    <header class="position-absolute z-2">
+        <div class="bg-light-subtle">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex d-lg-flex align-items-center p-2 d-none d-sm-none d-md-none d-lg-block">
+                        <div class="col-4 col-lg-4 text-secondary">
+                            <i class="fa-solid fa-phone text-secondary"></i>
+                            +91 78906 65438
+                        </div>
+                        <div class="col-4 col-lg-4 text-secondary">
+                            <i class="fa-solid fa-paper-plane text-secondary"></i>
+                            divusolanki07@gmail.com
+                        </div>
+                        <div class="col-4 col-lg-4 text-secondary">
+                            Open hours: Monday - Sunday 8:00AM - 9:00PM
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex align-items-center p-3 justify-content-between">
+                    <div class="col-2 col-4 col-sm-4 col-md-3 col-lg-2">
+                        <div class="logo fs-3">
+                            Testy <span class="text-warning">Bites</span>
+                        </div>
+                    </div>
+                    <div class="col-3 d-none d-lg-block"></div>
+                    <nav class="col-5 d-none d-sm-none d-lg-block">
+                        <ul class="d-flex m-0 d-lg-flex">
+                            <li class="list-unstyled ps-5">
+                                <a href="./food.ejs" class="text-decoration-none text-light">Home</a>
+                            </li>
+                            <li class="list-unstyled ps-5">
+                                <a href="./about.ejs" class="text-decoration-none link-warning link-offset-2 active">About</a>
+                            </li>
+                            <li class="list-unstyled ps-5">
+                                <a href="./menu.ejs" class="text-decoration-none text-light">Menu</a>
+                            </li>
+                            <li class="list-unstyled ps-5">
+                                <a href="./blog.ejs" class="text-decoration-none text-light">Stories</a>
+                            </li>
+                            <li class="list-unstyled ps-5">
+                                <a href="./contact.ejs" class="text-decoration-none text-light">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <div class="icon d-flex col-4 col-sm-4 col-md-3 col-lg-2 col-xl-3 justify-content-end justify-content-sm-end d-lg-none">
+                        <div class="menu" style="font-size: 20px;"><a href="#offcanvasTop" class="text-decoration-none text-secondary" data-bs-toggle="offcanvas"><i class="fa-solid fa-bars"></i> &nbsp;&nbsp; <span>MENU</span></a></div>
+                    </div>
+                    <div class="col-2 ms-5 d-none d-md-none d-lg-flex">
+                        <a href="./booking.ejs">
+                            <button class="btn btn-warning" type="button">Book A Table</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- <hr> -->
+    </header>
+
+    <main>
+        <section class="banner position-relative banner-xs banner-sm">
+            <div class="bg position-absolute"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 align-items-center text-center my-5 z-1">
+                        <h2 class="h1 display-5 mt-260 fw">About</h2>
+                        <div class="mt-3">
+                            <span class="border-bottom"><a href="./food.ejs" class="text-decoration-none text-light">HOME &nbsp;<i class="fa-solid fa-angle-right me-3"></i></a></span>
+                            <span class="border-bottom"><a href="./about.ejs" class="text-decoration-none text-light">ABOUT <i class="fa-solid fa-angle-right"></i></a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> 
+
+        <section class="pt-90">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex">
+                        <div class="col-6 d-flex flex-wrap d-nowrap-md d-flex-md">
+                            <div class="col-3 col-6 col-sm-6 col-md-3"><img src="./images/about.jpg" class="images pe-3 pe-0-xs" alt="a2"></div>
+                            <div class="col-3 col-6 col-sm-6 col-md-3"><img src="./images/about-1.jpg" class="image pt-4 pl-lg-170 pl-0-xs ms-md-90" alt="a1"></div>
+                        </div>
+                        <div class="col-6 ms-5 col-12 col-sm-12 col-md-6 col-lg-6">
+                            <div class="col-1 col-12 col-sm-12 col-md-1 col-lg-4">
+                                <h2 class="h1 text-center display-1 fg text-warning position-absolute z-n1 fo-100-xs fo-100-sm fo-100-md">about</h2>
+                                <h2 class="text-dark display-4 mt-5 fs-60-xs fs-50-md co-600">Feliciano  Restaurant</h2>
+                            </div>
+                            <div class="col-5 col-12 col-sm-12 col-md-5 col-lg-5 col-lg-8">
+                                <p class="text-secondary">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                                <span class="text-secondary">Mon - Fri <strong><span class="text-secondary"> 8 AM - 11 PM</span></strong></span>
+                                <div class="mt-4"><a href="#" class="text-decoration-none display-5 text-warning co-600 col-4">+ 1-978-123-4567</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pt-90">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex flex-wrap d-nowrap-lg justify-content-center">
+                        <div class="col-9 d-flex flex-wrap  d-nowrap-lg">
+                            <div class="col-3 pt-xs-30 pt-sm-30 col-12 col-sm-12 col-lg-3">
+                                <h2 class="display-5 text-xs-center text-sm-center text-lg-start text-warning co-600">18</h2>
+                                <div class="text-secondary text-xs-center text-sm-center text-lg-start" style="font-size: 14px;">YEARS OF EXPERIENCED</div>
+                            </div>
+                            <div class="col-2 pt-xs-30 pt-sm-30 col-12 col-sm-12 col-lg-2">
+                                <h2 class="display-5 text-xs-center text-sm-center text-lg-start text-warning co-600">100</h2>
+                                <div class="text-secondary text-xs-center text-sm-center text-lg-start" style="font-size: 14px;">MENUS/DISH</div>
+                            </div>
+                            <div class="col-2 pt-xs-30 pt-sm-30 col-12 col-sm-12 col-lg-2">
+                                <h2 class="display-5 text-xs-center text-sm-center text-lg-start text-warning co-600">50</h2>
+                                <div class="text-secondary text-xs-center text-sm-center text-lg-start" style="font-size: 14px;">STAFFS</div>
+                            </div>
+                            <div class="col-2 pt-xs-30 pt-sm-30 col-12 col-sm-12 col-lg-2">
+                                <h2 class="display-5 text-xs-center text-sm-center text-lg-start  text-warning co-600">15,000</h2>
+                                <div class="text-secondary text-xs-center text-sm-center text-lg-start" style="font-size: 14px;">HAPPY COSTOMERS</div>
+                            </div>
+                        </div>
+                        <div class="col-3 col-12 pt-xs-30 pt-sm-30 col-sm-12 col-lg-3 text-secondary">
+                            <p style="color: #666; word-spacing: 2px;" class="mb-2 text-xs-center text-sm-center text-lg-start">A small river named Duden</p> 
+                            <p style="color: #666; word-spacing: 2px;" class="mb-2 text-xs-center text-sm-center text-lg-start">flows by their place and</p> 
+                            <p style="color: #666; word-spacing: 2px;" class="mb-2 text-xs-center text-sm-center text-lg-start">supplies it with the necessary</p>
+                            <p style="color: #666; word-spacing: 2px;" class="mb-2 text-xs-center text-sm-center text-lg-start"> regelialia.</p> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pt-200">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex justify-content-center">
+                        <h2 class="h1 text-warning fg  position-absolute z-n1 fo-100-xs mt-xs-n65">Services</h2>
+                        <h2 class="text-dark display-4 co-600">Catering Services</h2>
+                    </div>
+                    <div class="col-12 pt-90">
+                        <div class="row row-cols-1 row-cols-md-3 g-4">
+                            <div class="col">
+                            <div class="card text-center border-0">
+                                <i class="fa-solid fa-cake-candles text-warning display-3 pt-2"></i>
+                                <div class="card-body">
+                                <h5 class="card-title text-center">Birthday Party</h5>
+                                <p class="card-text text-center text-secondary pt-2" style="font-size: 17px;">Even the all-powerful Pointing has no <br> control about the blind texts it is an <br> almost unorthographic. </p>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="col">
+                            <div class="card text-center border-0">
+                                <i class="fa-solid fa-handshake text-warning display-3 pt-2"></i>
+                                <div class="card-body">
+                                <h5 class="card-title text-center">Business Meetings</h5>
+                                <p class="card-text text-center text-secondary pt-2" style="font-size: 17px;">Even the all-powerful Pointing has no <br> control about the blind texts it is an <br> almost unorthographic.</p>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="col">
+                            <div class="card text-center border-0">
+                                <i class="fa-solid fa-bell-concierge text-warning display-3 pt-2"></i>
+                                <div class="card-body">
+                                <h5 class="card-title text-center">Wedding Party</h5>
+                                <p class="card-text text-center text-secondary pt-2" style="font-size: 17px;">Even the all-powerful Pointing has no <br> control about the blind texts it is an <br> almost unorthographic.</p>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pt-200 pb-90">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex justify-content-center">
+                        <h2 class="h1 text-warning fg display-1 position-absolute z-n1">Chef</h2>
+                        <h2 class="text-dark display-4 co-600">Our Master Chef</h2>
+                    </div>
+                    <div class="col-12 d-flex flex-wrap pt-90">
+                        <div class="col-3 col-12 col-md-6 col-lg-3">
+                            <img src="./images/chef-1.jpg" alt="" class="img-che rounded-3">
+                            <h5 class="ps-4">John Smooth</h5>
+                            <p class="che-po ps-4">Restaurant Owner</p>
+                            <div class="icons ps-4">
+                                <a href="#" class="d-flex">
+                                    <div class="twitter p-2 py-1"><i class="fa-brands fa-x-twitter" style="color: #c8a97e;"></i></div>
+                                    <div class="facebook p-2 py-1"><i class="fa-brands fa-facebook-f" style="color: #c8a97e;"></i></div>
+                                    <div class="google p-2 py-1"><i class="fa-brands fa-google-plus-g" style="color: #c8a97e;"></i></div>
+                                    <div class="insta p-2 py-1"><i class="fa-brands fa-instagram" style="color: #c8a97e;"></i></div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-3 col-12 col-md-6 col-lg-3">
+                             <img src="./images/chef-2.jpg.jpg" alt="" class="img-che rounded-3">
+                             <h5 class="ps-4">Rebeca Welson</h5>
+                             <p class="che-po ps-4">Head Che</p>
+                             <div class="icons ps-4">
+                                <a href="#" class="d-flex">
+                                    <div class="twitter p-2 py-1"><i class="fa-brands fa-x-twitter" style="color: #c8a97e;"></i></div>
+                                    <div class="facebook p-2 py-1"><i class="fa-brands fa-facebook-f" style="color: #c8a97e;"></i></div>
+                                    <div class="google p-2 py-1"><i class="fa-brands fa-google-plus-g" style="color: #c8a97e;"></i></div>
+                                    <div class="insta p-2 py-1"><i class="fa-brands fa-instagram" style="color: #c8a97e;"></i></div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-3 col-12 col-md-6 col-lg-3">
+                             <img src="./images/chef-3.jpg.jpg" alt="" class="img-che rounded-3">
+                             <h5 class="ps-4">Kharl Branyt</h5>
+                             <p class="che-po ps-4">Chef</p>
+                             <div class="icons ps-4">
+                                <a href="#" class="d-flex">
+                                    <div class="twitter p-2 py-1"><i class="fa-brands fa-x-twitter" style="color: #c8a97e;"></i></div>
+                                    <div class="facebook p-2 py-1"><i class="fa-brands fa-facebook-f" style="color: #c8a97e;"></i></div>
+                                    <div class="google p-2 py-1"><i class="fa-brands fa-google-plus-g" style="color: #c8a97e;"></i></div>
+                                    <div class="insta p-2 py-1"><i class="fa-brands fa-instagram" style="color: #c8a97e;"></i></div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-3 col-12 col-md-6 col-lg-3">
+                             <img src="./images/chef-4.jpg" alt="" class="img-che rounded-3">
+                             <h5 class="ps-4">Luke Simon</h5>
+                             <p class="che-po ps-4">Chef</p>
+                             <div class="icons ps-4">
+                                <a href="#" class="d-flex">
+                                    <div class="twitter p-2 py-1"><i class="fa-brands fa-x-twitter" style="color: #c8a97e;"></i></div>
+                                    <div class="facebook p-2 py-1"><i class="fa-brands fa-facebook-f" style="color: #c8a97e;"></i></div>
+                                    <div class="google p-2 py-1"><i class="fa-brands fa-google-plus-g" style="color: #c8a97e;"></i></div>
+                                    <div class="insta p-2 py-1"><i class="fa-brands fa-instagram" style="color: #c8a97e;"></i></div>
+                                </a>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pt-90 back">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex flex-wrap d-flex-md flex-md-nowrap">
+                        <div class="col-8 bg-white col-12 col-md-8 ms-3">
+                            <span class="display-1 fo-100 fg mt-m40 text-warning ps-200 ps-200-xs ps-200-sm ps-200-lg position-absolute fo-100-xs fo-100-sm fs-75-md fo-100-lg">Book a table</span>
+                            <h2 class="text-dark co-600 mt-3 display-4 display-5-md fw text-warning ps-200 ps-200-xs ps-200-sm ps-200-lg fs-60-xs display-4-xl">Make Reservation</h2>
+                            <form class="g-3 ps-5 rounded-0">
+                                <div class="col-12 d-flex flex-wrap">
+                                    <div class="col-6 col-12 col-md-6 mt-md-4 pe-4">
+                                        <lable class="text-black h6">Name</lable>
+                                        <input type="text" class="form-control p-2" placeholder="Your Name" aria-label="First name"/>
+                                    </div>
+                                    <div class="col-6 col-12 col-md-6 mt-md-4 pe-4 pe-sm-3">
+                                        <lable class="text-black h6">Email</lable>
+                                        <input type="email" class="form-control p-2" placeholder="Your Email" aria-label="Email"/>
+                                    </div>
+                                </div>
+                                <div class="col-12 d-flex flex-wrap d-flex-md">
+                                    <div class="col-6 col-12 col-md-6 mt-md-4 pe-4">
+                                        <lable class="text-black h6">Phone</lable>
+                                        <input type="number" class="form-control p-2" placeholder="Number" aria-label="Phone"/>
+                                    </div>
+                                    <div class="col-6 col-12 col-md-6 mt-md-4 pe-4 pe-sm-3">
+                                        <lable class="text-black h6">Date</lable>
+                                        <input type="date" class="form-control p-2" placeholder="Date" aria-label="date"/>
+                                    </div>
+                                </div>
+                                <div class="col-12 d-flex flex-wrap d-flex-md">
+                                    <div class="col-6 col-12 col-md-6 mt-md-4 pe-4 pe-sm-3">
+                                        <lable class="text-black h6">Time</lable>
+                                        <input type="time" class="form-control p-2" aria-label="time"/>
+                                    </div>
+                                    <div class="col-6 col-12 col-md-6 mt-md-4 pe-4 pe-sm-3">
+                                        <lable class="text-black h6">Person</lable>
+                                        <input type="number" class="form-control p-2" aria-label="number"/>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-center mt-md-4 mb-5">
+                                    <button class="btn btn-warning p-3 rounded-0 col-6  mb-0-xs">Make A Reservation</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="col-4"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pt-90">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex justify-content-center">
+                        <h2 class="h1 text-warning fg display-1 position-absolute z-n1">Testimony</h2>
+                        <h2 class="text-dark display-4 co-600">Happy Customer</h2>
+                    </div>
+                    <div class="col-12 flex-wrap d-nowrap-md pt-90">
+                        <div class="row row-cols-1 row-cols-md-3 g-4">
+                            <div class="col-4 col-12 col-sm-12 col-md-4">
+                              <div class="card text-center border-0 align-items-center">
+                                <img src="./images/person_1.jpg" class="card-img-top cost" alt="...">
+                                    <div class="bg-warning position-absolute quote quote-md quote-lg quote-xl quote-xxl d-flex align-items-center justify-content-center"><i class="fa-solid fa-quote-left text-light"></i></div>
+                                <div class="card-body">
+                                    <p class="card-text text-secondary pt-5 fo-17">Far far away, behind the word <br> mountains, far from the countries <br> Vokalia and Consonantia, there live <br> the blind texts.</p>
+                                    <h5 class="card-title pt-1">Ian Boner</h5>
+                                    <div class="text-secondary pt-2">Costomer</div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="col-4 col-12 col-sm-12 col-md-4">
+                              <div class="card text-center border-0 align-items-center">
+                                <img src="./images/person_3.jpg" class="card-img-top cost position-relative" alt="...">
+                                    <div class="bg-warning position-absolute quote quote-md quote-lg quote-xl quote-xxl d-flex align-items-center justify-content-center"><i class="fa-solid fa-quote-left text-light"></i></div>
+                                <div class="card-body">
+                                    <p class="card-text text-secondary pt-5 fo-17">Far far away, behind the word <br> mountains, far from the countries <br> Vokalia and Consonantia, there live <br> the blind texts.</p>
+                                    <h5 class="card-title pt-1">Jason McClean</h5>
+                                    <div class="text-secondary pt-2">Costomer</div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="col-4 col-12 col-sm-12 col-md-4">
+                              <div class="card text-center border-0 align-items-center">
+                                <img src="./images/person_2.jpg" class="card-img-top cost" alt="...">
+                                    <div class="bg-warning position-absolute quote quote-md quote-lg quote-xl quote-xxl d-flex align-items-center justify-content-center"><i class="fa-solid fa-quote-left text-light"></i></div>
+                                <div class="card-body">
+                                    <p class="card-text text-secondary pt-5 fo-17">Far far away, behind the word <br> mountains, far from the countries <br> Vokalia and Consonantia, there live <br> the blind texts.</p>
+                                    <h5 class="card-title pt-1">Mark Stevenson</h5>
+                                    <div class="text-secondary pt-2">Costomer</div>
+                                </div>
+                              </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black mt-90">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex flex-wrap">
+                    <div class="col-3 pt-80 col-12 col-md-6 col-lg-3">
+                        <a href="#" class="text-decoration-none">
+                            <div class="logo fs-3">
+                                Testy <span class="text-warning">Bites</span>
+                            </div>
+                        </a>
+                        <p class="mt-20 pe-5">
+                            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.
+                        </p>
+                        <div class="d-flex">
+                        <div class="card card-b align-items-center pt-2 ms-2">
+                            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                        <div class="card card-b align-items-center pt-2 ms-2">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                        <div class="card card-b align-items-center pt-2 ms-2">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-3 pt-80 col-12 col-md-6 col-lg-3">
+                        <p class="h5">Open Hours</p>
+                        <div class="mt-20 d-flex">
+                            <div>
+                                <div class="pt-2">Monday</div>
+                                <div class="pt-2">Tuesday</div>
+                                <div class="pt-2">Wednesday</div>
+                                <div class="pt-2">Thursday</div>
+                                <div class="pt-2">Saturday</div>
+                                <div class="pt-2">Sunday</div>
+                            </div>
+                            <div class="ps-4">
+                                <div class="pt-2">9:00 - 24:00</div>
+                                <div class="pt-2">9:00 - 24:00</div>
+                                <div class="pt-2">9:00 - 24:00</div>
+                                <div class="pt-2">9:00 - 24:00</div>
+                                <div class="pt-2">9:00 - 24:00</div>
+                                <div class="pt-2">9:00 - 24:00</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 pt-80 col-12 col-md-6 col-lg-3">
+                        <p class="h5">Instagram</p>
+                        <div class="col-12 pe-5 pe-lg-3 pe-xl-5">
+                            <a href="#">
+                                <div class="col-6 d-flex mt-20">
+                                    <img src="./images/insta-1.jpg" alt="i1" class="img">
+                                    <img src="./images/insta-2.jpg" alt="i2" class="img">
+                                    <img src="./images/insta-3.jpg" alt="i4" class="img">
+                                </div>
+                                <div class="col-6 d-flex">
+                                    <img src="./images/insta-4.jpg" alt="i5" class="img">
+                                    <img src="./images/insta-5.jpg" alt="i4" class="img">
+                                    <img src="./images/insta-6.jpg" alt="i5" class="img">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-3 pt-80 col-12 col-md-6 col-lg-3">
+                        <p class="h5">Newsletter</p>
+                        <p class="mt-20">
+                            Far far away, behind the word mountains, far from the countries.
+                        </p>
+                        <button class="btn d col-12">
+                            <input type="email" placeholder="email" aria-label="email" class="form-control bg-tr text-light">
+                        </button>
+                        <div class="mt-20 p-3">
+                            <button class="btn btn-warning p-2 col-12">Subcribe</button>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-center mt-60">Design by &nbsp; <i class="fa-solid fa-heart"></i> &nbsp; Divya solanki</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
